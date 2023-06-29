@@ -13,4 +13,4 @@ My Disc Bag website [here.](https://mydiscbag.com/)
 ## Main Features
 [Information on the main features found at the bottom of the main My Disc Bag page.](https://github.com/MyOwnSpace99/My-Disc-Bag-User-Guide/wiki/Main-Features)
 ## Other Features
-A look at other useful features My Disc Bag offers.]((https://github.com/MyOwnSpace99/My-Disc-Bag-User-Guide/wiki/Other-Features)
+[A look at other useful features My Disc Bag offers.](https://github.com/MyOwnSpace99/My-Disc-Bag-User-Guide/wiki/Other-Features)
